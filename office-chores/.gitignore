@@ -1,0 +1,5 @@
+node_modules/
+server/dist/
+server/chores.db
+client/dist/
+.env
